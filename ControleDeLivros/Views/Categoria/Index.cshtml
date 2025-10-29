@@ -1,0 +1,28 @@
+﻿@model IEnumerable<ControleDeLivros.Models.Categoria>
+<h2>Categorias</h2>
+<a asp-action="Create" class="btn btn-outline-success">Nova Categoria</a>
+<br />
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nome</th>
+         
+        <tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Nome</td>
+                
+                <a asp-action="Edit" asp-route-id="@item.Id" class=" btn btn-warning">Editar</a>
+                <a asp-action="Delete" asp-route-id="@item.Id" class=" btn btn-danger">Deletar</a>
+            </tr>
+        }
+    </tbody>
+
+</table>

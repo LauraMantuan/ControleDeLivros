@@ -1,0 +1,30 @@
+﻿@model ControleDeLivros.Models.Livro
+
+<h1>Editar Livro</h1>
+
+<br />
+<form asp-action="Edit" method="post">
+    <div class="form-group">
+        <label>Titulo</label>
+        <input type="text" asp-for="Titulo" name="Titulo" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+        <label>Autor</label>
+        <input type="number" asp-for="Autor" name="Autor" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+        <label>AnoPublicacao</label>
+        <input type="date" asp-for="AnoPublicacao" name="AnoPublicacao" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+        <label>Estoque</label>
+        <input type="number" asp-for="Estoque" name="Estoque" class="form-control" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary"> Salvar</button>
+    <a asp-action="Index" class="btn btn-secondary">Volta</a>
+
+</form>
